@@ -11,6 +11,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::controller(HomeController::class)->group(function () {
     Route::get('/', 'index')->name('home.index');
+    Route::post('/referral/clear', 'clearReferral')->name('referral.clear');
 });
 
 Route::controller(BookingController::class)->group(function () {

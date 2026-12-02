@@ -175,6 +175,7 @@
     }
 
     @media (max-width: 576px) {
+
         .btn-multi-add,
         .btn-multi-remove {
             flex: 1 1 calc(50% - 0.25rem);
@@ -182,6 +183,7 @@
             padding: 0.6rem 0.75rem;
         }
     }
+
 </style>
 
 <style>

@@ -156,6 +156,8 @@
     </div>
 </footer>
 
+<x-referral-float />
+
 <script>
     console.log('aff_id', @json(session('aff_id')));
     console.log('api_key', @json(session('api_key')));
